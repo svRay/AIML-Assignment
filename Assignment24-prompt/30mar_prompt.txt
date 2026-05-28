@@ -1,0 +1,27 @@
+1. Resume Generation
+
+Weak Prompt:
+“Make a resume”
+
+Strong Prompt:
+“Create a professional resume for a final-year Computer Science engineering student. Include sections for education, technical skills (Python, Java, SQL), projects, internships, and achievements. Format it clearly with bullet points and a clean structure.”
+
+--------------------------
+
+2. Business Idea
+
+Weak Prompt:
+“Give me a business idea”
+
+Strong Prompt
+“Suggest a low-investment business idea suitable for college students in India, including target audience, required resources, estimated cost, and potential profit.”
+
+---------------------------
+
+3. Study Plan
+
+Weak Prompt:
+“Give me a study plan”
+
+Strong Prompt:
+“Create a 4-week study plan for preparing for a Computer Science exam, covering Data Structures, Operating Systems, and DBMS. Include daily topics, revision time, and practice sessions.”

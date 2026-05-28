@@ -1,0 +1,10 @@
+Five Uses of Face/Object Detection
+Face recognition for smartphone unlocking
+Surveillance systems for security monitoring
+Self-driving cars detecting pedestrians and vehicles
+Attendance systems using face detection
+Retail stores analyzing customer behavior
+
+One Solution Design
+Smart Attendance System using Face Detection
+A camera captures images of students and detects faces in real time. The system compares detected faces with a stored database and automatically marks attendance. This reduces manual effort and prevents proxy attendance.

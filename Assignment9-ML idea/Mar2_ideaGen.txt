@@ -1,0 +1,12 @@
+College – Student Performance Prediction
+Input -> Attendance, internal marks, study hours, assignment scores
+Output = Predicted final grade or pass/fail result
+Healthcare – Disease Risk Prediction
+Input -> Age, medical history, symptoms, test results
+Output = Probability of disease or health risk level
+Shopping – Product Recommendation System
+Input -> User browsing history, purchase history, ratings
+Output = Personalized product recommendations
+College – Placement Prediction
+Input -> CGPA, technical skills, internship experience
+Output = Likelihood of placement

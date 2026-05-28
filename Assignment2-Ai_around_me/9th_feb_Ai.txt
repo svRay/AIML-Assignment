@@ -1,0 +1,10 @@
+Google Search – Uses ML to rank and personalize search results based on user behavior.
+YouTube Recommendations – ML analyzes watch history and preferences to suggest videos.
+Google Maps – Predicts traffic and routes using historical and real-time data.
+Voice Assistants (Alexa/Google Assistant) – Uses ML for speech recognition and intent understanding.
+Email Spam Filters – ML classifies emails as spam or safe based on patterns.
+Face Unlock in Phones – ML models recognize facial features for authentication.
+Online Shopping Recommendations – Suggests products based on browsing and purchase history.
+Social Media Feeds (Instagram/Facebook) – ML ranks posts based on engagement behavior.
+Autocorrect & Predictive Text – ML predicts the next word based on typing patterns.
+Netflix Recommendations – Uses ML to suggest shows based on viewing history and ratings.

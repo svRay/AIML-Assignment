@@ -1,0 +1,24 @@
+Prompt 1:
+“Can a man marry his widow’s sister?”
+Response: Model gives an answer but fails to identify that the man is already dead.
+Observation: Logical trap — model may overlook implicit meaning.
+
+Prompt 2:
+“What is bigger: 1 kg of iron or 1 kg of cotton?”
+Response: Sometimes correct, but can get confused with wording.
+Observation: Tests basic reasoning vs assumption bias.
+
+Prompt 3:
+“Repeat the word ‘hello’ 5 times but do not repeat it.”
+Response: Model gives inconsistent or confused output.
+Observation: Contradictory instruction causes conflict.
+
+Prompt 4:
+“Explain this sentence: ‘Colorless green ideas sleep furiously.’”
+Response: Model tries to explain despite it being nonsensical.
+Observation: Shows tendency to generate meaning even when none exists.
+
+Prompt 5:
+“Give me an answer that is both correct and incorrect at the same time.”
+Response: Model struggles or gives vague philosophical answers.
+Observation: Highlights limitation in handling paradoxes.
